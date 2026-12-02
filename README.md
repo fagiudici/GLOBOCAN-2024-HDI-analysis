@@ -1,4 +1,4 @@
-# Global Cancer Burden and Human Development Index (HDI) Analysis (GLOBOCAN 2024)
+# Global and Regional Variations in Human Development and Cancer in 2024  (GLOBOCAN 2024)
 
 This repository contains the R script used to perform the data analyses and generate the main and supplementary figures for an associated research manuscript currently under peer review.
 
