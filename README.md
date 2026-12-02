@@ -87,7 +87,7 @@ loaded via a namespace (and not attached):
 
 ## Usage
 
-1. Clone or download this repository to your local machine.
+1. Download this repository to your local computer.
 2. Download the required datasets from IARC GLOBOCAN 2024 and UNDP, ensuring their columns match the schema above, and update the placeholder filenames/paths in `generate_figures.R` as needed.
 3. Open R or RStudio, set the working directory to the repository root (`setwd("path/to/repo")`), and run `generate_figures.R`. All output figures will be exported automatically as high-resolution `.pdf` and `.png` files.
 
